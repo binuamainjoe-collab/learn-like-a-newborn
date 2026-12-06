@@ -28,6 +28,10 @@ translations, grammar named only after you've used it.
 The book text itself is copyrighted and is **not** in this repo (`corpus/` is gitignored).
 Everything in the skill is paraphrase with page references.
 
+## License
+MIT (see `LICENSE`) for the skill, scripts and graph in this repo. It doesn't cover *The Symbolic
+Species* itself: the ideas are Deacon's, and the book is © its author and publisher.
+
 ## Rebuild
 ```
 python -I scripts/build_concepts.py   # concepts/ from graph.json
