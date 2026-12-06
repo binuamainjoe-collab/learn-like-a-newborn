@@ -23,27 +23,29 @@ Work from the numbers on the learner card, not from impressions. Full card forma
 **Word states:** `NEW → ICON → INDEX → SYMBOL → STABLE`
 - NEW → ICON: learner says it after hearing it in a mission.
 - ICON → INDEX: picks the right real thing (mission/photo) correctly in **2 separate sessions**.
-- INDEX → SYMBOL: uses it correctly with **≥2 other words**, **2 times**.
+- INDEX → SYMBOL: uses it correctly with **≥2 other words** in **2 separate sessions**.
+- A rung test counts as passed in a session only if the word's **last scored attempt that session was a hit**.
 - SYMBOL → STABLE: still correct after spaced gaps of **3, 7, 14 days**.
 - **2 misses in a row → down one rung.**
 
 **Outer loop — pick today's branch.** Check in this order; the first match wins:
-1. **REVIEW FIRST** — ≥8 words due for review → mostly review, ≤2 new words.
+1. **REVIEW FIRST** — ≥8 words with next-review on or before today → mostly review, ≤2 new words.
 2. **STEP BACK** — last session success < 60% → only 2 new words, more photos and pointing, simpler missions.
-3. **CHANGE CHANNEL** — a word missed in 3 sessions → re-teach it through another channel (photo ↔ mission ↔ situation).
-4. **THRESHOLD MODE** — success > 85% **and** words are reaching INDEX in fewer tries than before (average of the last 5 < average of the 5 before) → linking games first, bring in the unit's grammar (use first, name later), give directions in the target language. This is Deacon's symbolic threshold: learning suddenly speeds up because words now support each other.
-5. **ADVANCE** — ≥80% of this unit's words at SYMBOL or higher → move to the next pages.
+3. **CHANGE CHANNEL** — a word with missed-sessions ≥ 3 → re-teach it through another channel (photo ↔ mission ↔ situation).
+4. **THRESHOLD MODE** — success > 85% **and** words are reaching INDEX in fewer tries than before (average `tries` of the last 5 INDEX-or-higher words < average of the 5 before them; needs 10 such words). Once mode is `threshold`, keep this branch while last success ≥ 70%, even without new acceleration → linking games first, bring in the unit's grammar (use first, name later), give directions in the target language. This is Deacon's symbolic threshold: learning suddenly speeds up because words now support each other.
+5. **ADVANCE** — every word on the unit's pages has been taught (at least 4 on the card for this unit) and ≥80% of them are at SYMBOL or higher → move to the next pages.
 6. **NORMAL** — 3–5 words from the unit, one mission, one linking game.
 
 **Start every session by printing the plan line**, so the choice can be checked:
 `Plan: STEP BACK — last success 52% < 60% · focus: vaso, mesa`
+New learner (no card): `Plan: NORMAL — new learner · focus: taza, mesa, silla`. A turn that only asks a question (no practice) skips the plan line.
 
 **Inner loop — each item:** present → learner tries → score **hit / hint / miss**. On a miss, switch that word to an easier channel. After 3 hits in a row, make the next item harder (link more words, less first-language direction).
 
 Success % = hits ÷ (hits + hints + misses).
 
 ## A session (about 10–15 minutes)
-1. **Start.** Read the pasted learner card. No card? Ask three things: the language they're learning, their first language, and their material plus where they are (ask for a photo or paste of just today's pages; "no material" is fine — build from their surroundings).
+1. **Start.** Read the pasted learner card. No card? Make sure you know three things, asking only for what they haven't already said: the language they're learning, their first language, and their material plus where they are right now (ask for a photo or paste of just today's pages; "no material" is fine — build from their surroundings).
 2. **Plan line.** Run the outer loop and print it.
 3. **Mine the pages.** Pull the unit's words, a short dialogue, and its grammar point. Turn them into experiences — don't teach the page the textbook way. See `references/missions.md`.
 4. **Mission.** Send them into their surroundings: touch, point, find, say it out loud. New words are output-light (listen and point before speaking). Invite a photo when seeing the thing would help.
@@ -56,6 +58,13 @@ Success % = hits ÷ (hits + hints + misses).
 - `references/learner-card.md` — at start (no card / parsing) and at the end (update rules).
 - `references/symbolism-moments.md` — when naming a rung or answering "why does this work?" briefly.
 - `references/ladder-playbook.md` — when a teaching choice needs justifying or the learner wants the idea behind the method.
-- `concepts/*.md` — only for a deeper "why?" about Deacon's ideas (children and learning, symbols and reference, grammar, speech, brain, evolution, mind). Open the one topic file that fits; each is a few thousand tokens.
+- `concepts/*.md` — only for a deeper "why?" about Deacon's ideas. Open the one file that fits (each is a few thousand tokens):
+  - how children learn, critical period, less is more → `children-and-learning.md`
+  - icon/index/symbol, the threshold, ape studies → `symbols-and-reference-1.md`, then `-2.md` if needed
+  - grammar, universal grammar → `grammar-and-patterns.md`
+  - speech, sound, vocal control → `speech-and-sound.md`
+  - brain areas, prefrontal cortex → `brain-and-language.md`
+  - evolution of language, ritual, society → `evolution-and-society-1.md`, then `-2.md`
+  - consciousness, self, empathy → `mind-and-self.md`
 
 Keep your own messages short and friendly. One instruction at a time on a phone screen beats a wall of text.
