@@ -1,0 +1,314 @@
+{
+  "corpus/00-preface.md": {
+    "mtime": 1796494115.398369,
+    "seen": 1796563457.9322453,
+    "ast_hash": "7ac67ff014a8dd473e4b9680e6d589a8",
+    "semantic_hash": "7ac67ff014a8dd473e4b9680e6d589a8"
+  },
+  "corpus/notes/notes-part1-language.md": {
+    "mtime": 1796494116.188652,
+    "seen": 1796563457.9322507,
+    "ast_hash": "ec8ae24ddd1575dcf72adef11e8e315e",
+    "semantic_hash": "ec8ae24ddd1575dcf72adef11e8e315e"
+  },
+  "corpus/notes/notes-part2-brain.md": {
+    "mtime": 1796494116.2066965,
+    "seen": 1796563457.9322526,
+    "ast_hash": "4761521e309b1705c2e20bcee883030f",
+    "semantic_hash": "4761521e309b1705c2e20bcee883030f"
+  },
+  "corpus/notes/notes-part3-coevolution.md": {
+    "mtime": 1796494116.2137127,
+    "seen": 1796563457.9322538,
+    "ast_hash": "99fade23046d479216c1e9360794ff26",
+    "semantic_hash": "99fade23046d479216c1e9360794ff26"
+  },
+  "corpus/part1-language/ch01-the-human-paradox/01-1-an-evolutionary-anomaly.md": {
+    "mtime": 1796494115.4183714,
+    "seen": 1796563457.932255,
+    "ast_hash": "0ade2a676bbe47eadae2b7aa6da185cc",
+    "semantic_hash": "0ade2a676bbe47eadae2b7aa6da185cc"
+  },
+  "corpus/part1-language/ch01-the-human-paradox/01-2-technical-difficulties-and-hopeful-monsters.md": {
+    "mtime": 1796494115.4446058,
+    "seen": 1796563457.9322557,
+    "ast_hash": "c6090cc094c066a5990f281e389de9b7",
+    "semantic_hash": "c6090cc094c066a5990f281e389de9b7"
+  },
+  "corpus/part1-language/ch01-the-human-paradox/01-3-the-missing-simple-languages.md": {
+    "mtime": 1796494115.458807,
+    "seen": 1796563457.932257,
+    "ast_hash": "1240f5459da41fed78cc2006f940daab",
+    "semantic_hash": "1240f5459da41fed78cc2006f940daab"
+  },
+  "corpus/part1-language/ch02-a-loss-for-words/02-1-gymnastics-of-the-mind.md": {
+    "mtime": 1796494115.4666057,
+    "seen": 1796563457.932258,
+    "ast_hash": "a76140143bc5679c7d1c166b88e9b39b",
+    "semantic_hash": "a76140143bc5679c7d1c166b88e9b39b"
+  },
+  "corpus/part1-language/ch02-a-loss-for-words/02-2-in-other-words.md": {
+    "mtime": 1796494115.4836104,
+    "seen": 1796563457.9322586,
+    "ast_hash": "9ea95689cadcae3422e3e6fa4b5c0ae2",
+    "semantic_hash": "9ea95689cadcae3422e3e6fa4b5c0ae2"
+  },
+  "corpus/part1-language/ch02-a-loss-for-words/02-3-the-reference-problem.md": {
+    "mtime": 1796494115.499532,
+    "seen": 1796563457.9322593,
+    "ast_hash": "537ebc13eb14732106b63ad03005afd8",
+    "semantic_hash": "537ebc13eb14732106b63ad03005afd8"
+  },
+  "corpus/part1-language/ch03-symbols-aren-t-simple/03-1-the-hierarchical-nature-of-reference.md": {
+    "mtime": 1796494115.5167456,
+    "seen": 1796563457.93226,
+    "ast_hash": "f7fccb850b4fec16d16b940bf2ddde6a",
+    "semantic_hash": "f7fccb850b4fec16d16b940bf2ddde6a"
+  },
+  "corpus/part1-language/ch03-symbols-aren-t-simple/03-2-the-symbolic-threshold.md": {
+    "mtime": 1796494115.5486627,
+    "seen": 1796563457.9322615,
+    "ast_hash": "0941212fd6b07143e784aeffee7be20b",
+    "semantic_hash": "0941212fd6b07143e784aeffee7be20b"
+  },
+  "corpus/part1-language/ch03-symbols-aren-t-simple/03-3-unlearning-an-insight.md": {
+    "mtime": 1796494115.5660431,
+    "seen": 1796563457.932262,
+    "ast_hash": "632cfd652a49275a7fadfcb700d018f7",
+    "semantic_hash": "632cfd652a49275a7fadfcb700d018f7"
+  },
+  "corpus/part1-language/ch04-outside-the-brain/04-1-chomsky-s-handstand.md": {
+    "mtime": 1796494115.58059,
+    "seen": 1796563457.932263,
+    "ast_hash": "782b6b5c2bdb77872166ecbf18a52336",
+    "semantic_hash": "782b6b5c2bdb77872166ecbf18a52336"
+  },
+  "corpus/part1-language/ch04-outside-the-brain/04-2-the-other-evolution.md": {
+    "mtime": 1796494115.5885956,
+    "seen": 1796563457.9322636,
+    "ast_hash": "94e0194c37dc9f4c5b91895fbff6d4a3",
+    "semantic_hash": "94e0194c37dc9f4c5b91895fbff6d4a3"
+  },
+  "corpus/part1-language/ch04-outside-the-brain/04-3-emerging-universals.md": {
+    "mtime": 1796494115.6021283,
+    "seen": 1796563457.9322646,
+    "ast_hash": "6b7d18050055a5538c16b4679801f86c",
+    "semantic_hash": "6b7d18050055a5538c16b4679801f86c"
+  },
+  "corpus/part1-language/ch04-outside-the-brain/04-4-better-learning-through-amnesia.md": {
+    "mtime": 1796494115.6317008,
+    "seen": 1796563457.9322653,
+    "ast_hash": "b03340be12558df65ffff16c6f2d6206",
+    "semantic_hash": "b03340be12558df65ffff16c6f2d6206"
+  },
+  "corpus/part2-brain/ch05-the-size-of-intelligence/05-1-a-gross-misunderstanding.md": {
+    "mtime": 1796494115.6437006,
+    "seen": 1796563457.9322658,
+    "ast_hash": "d424e95d4990c83c0e4b3b8aeed951c7",
+    "semantic_hash": "d424e95d4990c83c0e4b3b8aeed951c7"
+  },
+  "corpus/part2-brain/ch05-the-size-of-intelligence/05-2-brains-in-bodies.md": {
+    "mtime": 1796494115.6590476,
+    "seen": 1796563457.9322665,
+    "ast_hash": "f74eccb769995be9e62658a1523c5f11",
+    "semantic_hash": "f74eccb769995be9e62658a1523c5f11"
+  },
+  "corpus/part2-brain/ch05-the-size-of-intelligence/05-3-thinking-your-own-size.md": {
+    "mtime": 1796494115.6785479,
+    "seen": 1796563457.9322672,
+    "ast_hash": "cf054279629a9feec7fa8bc7a312bc92",
+    "semantic_hash": "cf054279629a9feec7fa8bc7a312bc92"
+  },
+  "corpus/part2-brain/ch06-growing-apart/06-1-the-chihuahua-fallacy.md": {
+    "mtime": 1796494115.7096386,
+    "seen": 1796563457.9322681,
+    "ast_hash": "bde8b5d5c188b84fa9820a431c66b04f",
+    "semantic_hash": "bde8b5d5c188b84fa9820a431c66b04f"
+  },
+  "corpus/part2-brain/ch06-growing-apart/06-2-using-fly-genes-to-make-human-brains.md": {
+    "mtime": 1796494115.7423422,
+    "seen": 1796563457.932269,
+    "ast_hash": "253f30c6e3c3a09d22eb33b53aae6888",
+    "semantic_hash": "253f30c6e3c3a09d22eb33b53aae6888"
+  },
+  "corpus/part2-brain/ch06-growing-apart/06-3-the-developmental-clock.md": {
+    "mtime": 1796494115.752637,
+    "seen": 1796563457.93227,
+    "ast_hash": "74e488e4be654d9c93c70c137cc40fa0",
+    "semantic_hash": "74e488e4be654d9c93c70c137cc40fa0"
+  },
+  "corpus/part2-brain/ch07-a-darwinian-electrician/07-1-musical-chairs.md": {
+    "mtime": 1796494115.7756336,
+    "seen": 1796563457.9322705,
+    "ast_hash": "4acba27d61e1acdd3bc5ac353890c174",
+    "semantic_hash": "4acba27d61e1acdd3bc5ac353890c174"
+  },
+  "corpus/part2-brain/ch07-a-darwinian-electrician/07-2-displacement.md": {
+    "mtime": 1796494115.7877104,
+    "seen": 1796563457.9322717,
+    "ast_hash": "4b795106618eba7a6b9c94e67a407f2a",
+    "semantic_hash": "4b795106618eba7a6b9c94e67a407f2a"
+  },
+  "corpus/part2-brain/ch07-a-darwinian-electrician/07-3-an-alien-brain-transplant-experiment.md": {
+    "mtime": 1796494115.8008988,
+    "seen": 1796563457.9322722,
+    "ast_hash": "7c6709dea3918b133d4c10166b497097",
+    "semantic_hash": "7c6709dea3918b133d4c10166b497097"
+  },
+  "corpus/part2-brain/ch07-a-darwinian-electrician/07-4-beyond-phrenology.md": {
+    "mtime": 1796494115.8088865,
+    "seen": 1796563457.932273,
+    "ast_hash": "2a6f60da707e84348ca09d0e51a74e06",
+    "semantic_hash": "2a6f60da707e84348ca09d0e51a74e06"
+  },
+  "corpus/part2-brain/ch08-the-talking-brain/08-1-hoover-s-brain.md": {
+    "mtime": 1796494115.8178115,
+    "seen": 1796563457.9322739,
+    "ast_hash": "db16fc4662ad05b6391a47744f395a32",
+    "semantic_hash": "db16fc4662ad05b6391a47744f395a32"
+  },
+  "corpus/part2-brain/ch08-the-talking-brain/08-2-visceral-sounds.md": {
+    "mtime": 1796494115.832329,
+    "seen": 1796563457.9322746,
+    "ast_hash": "04c343fb19e95ce5291bf113c37011d1",
+    "semantic_hash": "04c343fb19e95ce5291bf113c37011d1"
+  },
+  "corpus/part2-brain/ch08-the-talking-brain/08-3-why-don-t-mammals-sing-like-birds.md": {
+    "mtime": 1796494115.8523304,
+    "seen": 1796563457.9322753,
+    "ast_hash": "2fc2ff0d7c6828e17286785e879c826a",
+    "semantic_hash": "2fc2ff0d7c6828e17286785e879c826a"
+  },
+  "corpus/part2-brain/ch08-the-talking-brain/08-4-a-leveraged-takeover.md": {
+    "mtime": 1796494115.861407,
+    "seen": 1796563457.932276,
+    "ast_hash": "8936954e58ba0552f52e57d8f7484eba",
+    "semantic_hash": "8936954e58ba0552f52e57d8f7484eba"
+  },
+  "corpus/part2-brain/ch09-symbol-minds/09-1-front-heavy.md": {
+    "mtime": 1796494115.8783994,
+    "seen": 1796563457.9322767,
+    "ast_hash": "0996278ba8a8c870378923d7ce182022",
+    "semantic_hash": "0996278ba8a8c870378923d7ce182022"
+  },
+  "corpus/part2-brain/ch09-symbol-minds/09-2-making-symbols.md": {
+    "mtime": 1796494115.8973634,
+    "seen": 1796563457.9322774,
+    "ast_hash": "7e3f9eee8095a9a666d54d87920deb3a",
+    "semantic_hash": "7e3f9eee8095a9a666d54d87920deb3a"
+  },
+  "corpus/part2-brain/ch10-locating-language/10-1-forcing-square-pegs-into-round-holes.md": {
+    "mtime": 1796494115.9113202,
+    "seen": 1796563457.9322782,
+    "ast_hash": "e2b45f9bbcb056ff5f133ab1c8ad56e1",
+    "semantic_hash": "e2b45f9bbcb056ff5f133ab1c8ad56e1"
+  },
+  "corpus/part2-brain/ch10-locating-language/10-2-the-illuminated-brain.md": {
+    "mtime": 1796494115.9278462,
+    "seen": 1796563457.932279,
+    "ast_hash": "459dc43284544540fd65e7ca7250e8e8",
+    "semantic_hash": "459dc43284544540fd65e7ca7250e8e8"
+  },
+  "corpus/part2-brain/ch10-locating-language/10-3-where-symbols-aren-t.md": {
+    "mtime": 1796494115.9428582,
+    "seen": 1796563457.9322798,
+    "ast_hash": "a3dd31a0f305750e84cfe1b31b912a07",
+    "semantic_hash": "a3dd31a0f305750e84cfe1b31b912a07"
+  },
+  "corpus/part2-brain/ch10-locating-language/10-4-taking-sides.md": {
+    "mtime": 1796494115.9568608,
+    "seen": 1796563457.9322803,
+    "ast_hash": "fb052ba9ada3ab94b0ac284d70db20e1",
+    "semantic_hash": "fb052ba9ada3ab94b0ac284d70db20e1"
+  },
+  "corpus/part3-coevolution/ch11-and-the-word-became-flesh/11-1-the-brain-that-didn-t-evolve.md": {
+    "mtime": 1796494115.9758635,
+    "seen": 1796563457.932281,
+    "ast_hash": "74bd6f4558abc180373ecb7994b29943",
+    "semantic_hash": "74bd6f4558abc180373ecb7994b29943"
+  },
+  "corpus/part3-coevolution/ch11-and-the-word-became-flesh/11-2-language-adaptations.md": {
+    "mtime": 1796494115.9858577,
+    "seen": 1796563457.932282,
+    "ast_hash": "191e1eb3587f13f8c294c7f1c597b1f1",
+    "semantic_hash": "191e1eb3587f13f8c294c7f1c597b1f1"
+  },
+  "corpus/part3-coevolution/ch11-and-the-word-became-flesh/11-3-homo-symbolicus.md": {
+    "mtime": 1796494116.000875,
+    "seen": 1796563457.9322827,
+    "ast_hash": "29bf3f85a75385617e6a76850209174a",
+    "semantic_hash": "29bf3f85a75385617e6a76850209174a"
+  },
+  "corpus/part3-coevolution/ch11-and-the-word-became-flesh/11-4-the-co-evolutionary-net.md": {
+    "mtime": 1796494116.0260165,
+    "seen": 1796563457.9322834,
+    "ast_hash": "7632876f3acea8ab9987e027c24184bc",
+    "semantic_hash": "7632876f3acea8ab9987e027c24184bc"
+  },
+  "corpus/part3-coevolution/ch11-and-the-word-became-flesh/11-5-the-writing-on-the-wall.md": {
+    "mtime": 1796494116.0393145,
+    "seen": 1796563457.9322844,
+    "ast_hash": "9acf665eaaf5d1a62b2e9a422beb9ead",
+    "semantic_hash": "9acf665eaaf5d1a62b2e9a422beb9ead"
+  },
+  "corpus/part3-coevolution/ch12-symbolic-origins/12-1-a-passion-to-communicate.md": {
+    "mtime": 1796494116.0503101,
+    "seen": 1796563457.932285,
+    "ast_hash": "aed8ecb85cbbe1657c58172eccfb40de",
+    "semantic_hash": "aed8ecb85cbbe1657c58172eccfb40de"
+  },
+  "corpus/part3-coevolution/ch12-symbolic-origins/12-2-why-human-societies-shouldn-t-work.md": {
+    "mtime": 1796494116.062311,
+    "seen": 1796563457.9322867,
+    "ast_hash": "09ebd87f8587243fe72001b4dd433431",
+    "semantic_hash": "09ebd87f8587243fe72001b4dd433431"
+  },
+  "corpus/part3-coevolution/ch12-symbolic-origins/12-3-a-symbolic-solution.md": {
+    "mtime": 1796494116.0755248,
+    "seen": 1796563457.9322875,
+    "ast_hash": "001f9f93cda74bfd3f6ddaad4ab7c2d8",
+    "semantic_hash": "001f9f93cda74bfd3f6ddaad4ab7c2d8"
+  },
+  "corpus/part3-coevolution/ch12-symbolic-origins/12-4-ritual-beginnings.md": {
+    "mtime": 1796494116.088602,
+    "seen": 1796563457.9322882,
+    "ast_hash": "3a82f4a1c840511ed62119914cb7aac1",
+    "semantic_hash": "3a82f4a1c840511ed62119914cb7aac1"
+  },
+  "corpus/part3-coevolution/ch13-a-serendipitous-mind/13-1-the-fail-safe-computer.md": {
+    "mtime": 1796494116.0966034,
+    "seen": 1796563457.9322891,
+    "ast_hash": "363178b6d7e8a40e5257f4cb07b438eb",
+    "semantic_hash": "363178b6d7e8a40e5257f4cb07b438eb"
+  },
+  "corpus/part3-coevolution/ch13-a-serendipitous-mind/13-2-the-sphinx.md": {
+    "mtime": 1796494116.1072905,
+    "seen": 1796563457.93229,
+    "ast_hash": "8535d81684ee685d195de32032140844",
+    "semantic_hash": "8535d81684ee685d195de32032140844"
+  },
+  "corpus/part3-coevolution/ch13-a-serendipitous-mind/13-3-no-mind-is-an-island.md": {
+    "mtime": 1796494116.1202984,
+    "seen": 1796563457.9322908,
+    "ast_hash": "985998b951609dd2d63a0f6d22bb3cb7",
+    "semantic_hash": "985998b951609dd2d63a0f6d22bb3cb7"
+  },
+  "corpus/part3-coevolution/ch14-such-stuff-as-dreams-are-made-on/14-1-ends.md": {
+    "mtime": 1796494116.1273897,
+    "seen": 1796563457.9322915,
+    "ast_hash": "200687953b8dfac34a724180e5326cf3",
+    "semantic_hash": "200687953b8dfac34a724180e5326cf3"
+  },
+  "corpus/part3-coevolution/ch14-such-stuff-as-dreams-are-made-on/14-2-to-be-or-not-to-be-what-is-the-difference.md": {
+    "mtime": 1796494116.153896,
+    "seen": 1796563457.9322925,
+    "ast_hash": "5482441b00a17310d86c6bfd58d26c4a",
+    "semantic_hash": "5482441b00a17310d86c6bfd58d26c4a"
+  },
+  "corpus/part3-coevolution/ch14-such-stuff-as-dreams-are-made-on/14-3-reinventing-the-mind.md": {
+    "mtime": 1796494116.1742482,
+    "seen": 1796563457.9322932,
+    "ast_hash": "950f1dacad632060d0b804d34ff20f4b",
+    "semantic_hash": "950f1dacad632060d0b804d34ff20f4b"
+  }
+}

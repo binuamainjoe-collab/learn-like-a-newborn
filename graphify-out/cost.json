@@ -1,0 +1,10 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-06T13:24:17.938044+00:00",
+      "subagent_tokens_combined_estimate": 2997465,
+      "note": "22 extraction subagents; in/out split not reported; 5 agents interrupted by a usage limit had no usage report, estimated at 135k each",
+      "files": 52
+    }
+  ]
+}
