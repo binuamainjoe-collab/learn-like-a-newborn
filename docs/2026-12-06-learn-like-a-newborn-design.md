@@ -132,7 +132,7 @@ skill/learn-like-a-newborn/
 GitHub repo `learn-like-a-newborn` (private), Project board "Learn Like a Newborn", issues #1-#8 = build steps 1-7 plus simulated tests.
 
 ## Build steps
-1. **Write design doc** to `C:\Users\ijo83\symbolic-species-kg\docs\2026-12-06-learn-like-a-newborn-design.md` (this content) and commit.
+1. **Write design doc** to `docs/` (this file) and commit.
 2. **Concept library generator** `scripts/build_concepts.py`: from `graphify-out/graph.json` select all 215 `learning_relevance` nodes + canonical core concepts (symbolic_reference, symbolic_threshold, hierarchy_of_reference, less_is_more_hypothesis, languages_adapt_to_children, baldwinian_evolution, …); group into 6–8 topic files by community; each entry ≈80 tokens = label, 1–2 line description, learning note, page, 3 related concepts. Enforce ≤ ~5k tokens per file (split a file if over).
 3. **Fix page refs for core concepts**: graph sometimes stores a non-primary page (e.g. Symbolic Threshold shows p. 44; main section starts p. 79). For every concept cited in the playbook, verify the page by searching `corpus/` and correct it.
 4. **Author** SKILL.md + 4 reference files by hand from the graph (paraphrase only; cite pages).
