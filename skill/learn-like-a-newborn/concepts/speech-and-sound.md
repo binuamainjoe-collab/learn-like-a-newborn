@@ -25,12 +25,12 @@ Related: Co-evolution of Language and Brain, Displacement, Lateralization
 ### Speech's Monopolization of Symbol Transmission (p. 353)
 Deacon describes evolution's analogue of monopolization: the earliest symbolic communication was multimodal, and over 2 million years vocal forms progressively took over functions served by nonvocal forms, so speech now appears nearly autonomous, though it is still not freed from nonverbal supports.
 *For learners:* Speech is the vehicle that first introduces children to symbols, yet it still leans on gesture and context.
-Related: Children's Language Learning, Dual Inheritance, Baldwinian Evolution Mostly Targeted Speech, Not Gesture
+Related: Children's Language Learning, Dual Inheritance, Multimodal Early Symbolic Communication
 
 ### Motherese / Baby Talk (p. 105)
 The exaggerated, gesture-rich, ritualized speech adults spontaneously use with young children. Deacon suggests early hominid speech resembled motherese more than aphasic speech: constrained word order, small chunks, embedded in gesture and intonation.
 *For learners:* Child-directed speech uses redundancy, exaggerated prosody and gesture to lighten memory and articulatory demands - a model for supportive input to learners.
-Related: Children's Language Learning, Social-Context Critique of UG, External Social Support for Symbol Learning
+Related: Children's Language Learning, External Social Support for Symbol Learning, Social-Context Critique of UG
 
 ### Assumption that Complexity Blocks Language (p. 25)
 The widely held view, which Deacon rejects, that language is rare because of its byzantine complexity and heavy demands on learning and memory, and that a prior brain change (more intelligence, better vocal-auditory skills, lateralization, built-in grammar) removed this barrier.
@@ -80,7 +80,7 @@ Related: Lateralization, Speech Prosody, Right Hemisphere Damage: Narrative and 
 ### Skilled Motor Learning and Offloading (p. 237)
 Skilled behaviors are composed and tested under cortical monitoring, then 'offloaded' to subcortical systems (basal ganglia, cerebellum) to run as rapid, unanalyzed routines, so well-practiced skills become as fast and automatic as innate ones.
 *For learners:* Articulation in a new language starts as slow, monitored cortical control and becomes automatic only through practice that offloads routines to subcortical systems.
-Related: Cerebellum, Skeletal Motor System, Basal Ganglia
+Related: Cerebellum, Skeletal Motor System, Primary Motor Cortex
 
 ### Speech Inverts the Call Pattern (p. 246)
 In calls, visceral vocal-respiratory programs are in the foreground against stable oral postures (skeletal subordinated to visceral). In speech the relation is inverted: rapid skeletal articulation carries the information against a stable vocal-respiratory background.

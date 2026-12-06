@@ -2,12 +2,12 @@
 
 How language and brains co-evolved, and the social origins of symbols. Page numbers refer to the printed book.
 
-### Symbol Learning (p. 83)
+### Symbol Learning (p. 92)
 The special learning problem of acquiring symbolic reference: learners start by learning symbol-object correlations but must then treat them as mere clues to the more crucial, weakly correlated relationships among symbols. Words with similar function tend to alternate rather than co-occur, and exact combinations rarely repeat, making it 'hardly a recipe' for indexical learning.
 *For learners:* Memorized word-translation pairs are only the scaffolding; learners must shift attention to how words relate within sentences.
 Related: Symbolic Reference, Indexical Reference, Children's Language Learning
 
-### Baldwinian Evolution (p. 113)
+### Baldwinian Evolution (p. 322)
 A Darwinian mechanism, outlined by James Mark Baldwin, in which learning and behavioral flexibility let organisms enter new niches, changing the selection pressures their descendants face so that traits easing the new behavior get favored. It explains how behavior can steer evolution without Lamarckian inheritance of acquired traits.
 *For learners:* Human brains were shaped to learn languages, so the human learning system is biased in ways that make language acquisition easier for us than for other species.
 Related: Universal Grammar, Children's Language Learning, Co-evolution of Language and Brain
@@ -21,7 +21,7 @@ Related: Symbolic Reference, Indexical Reference, Mentalese
 Deacon's heuristic of language as an independent life form colonizing and parasitizing brains to reproduce. It highlights possible conflicts of reproductive interest and that many features may exist for transmissibility rather than for conveying information.
 Related: Co-evolution of Language and Brain, Languages Adapted to Children's Learning Biases, Memes
 
-### Ritual (p. 58)
+### Ritual (p. 401)
 Deacon's answer to how the first symbol users, lacking trainers and modern brains, could learn symbols: ritual provides massive repetition and emotionally intense group attention that shifts focus from concrete sign-object links to the abstract system of sign-sign relations. It remains central to symbolic 'education' and to establishing hard or mistrusted symbolic relationships today.
 *For learners:* Repetitive, game-like, emotionally engaging routines help learners move from memorized word-object pairs to grasping how words relate within the system.
 Related: Children's Language Learning, Symbol Learning, Yanomamo Peace Feast
@@ -34,7 +34,7 @@ Related: Symbolic Reference, Indexical Reference, Animal Language Training
 ### Evolved Learning Predispositions (p. 337)
 Biases to learn certain classes of associations, attend to particular features, or be motivated toward certain domains can be selected when learning demands are consistent and the circuits invariant. Learning is not a generic function; biases are both cause and consequence of Baldwinian evolution, and invariants of the language-learning context, including social ones, may have been internalized.
 *For learners:* Human learners come equipped with biases tuned to the language-learning situation, including social interaction, so learning in rich social contexts works with these biases.
-Related: Baldwinian Evolution, Language Instinct, Genetic Assimilation
+Related: Baldwinian Evolution, Genetic Assimilation, Language Instinct
 
 ### Ordinality and Transitivity Learning (p. 483)
 Learning ordered relations (A>B, B>C implies A>C), shown in chimps, rhesus monkeys (Hauser 1995) and rats (Eichenbaum 1996). These are token-object and token-token associative components of number symbols but can be acquired as mere indexical associations.
@@ -64,7 +64,7 @@ Related: Pointing, Washoe, Bellugi and Klima (1982)
 ### Contiguity Constraint on Phrases (p. 337)
 Languages build higher-order units from contiguous parts and do not intermix noun- and verb-phrase parts (limited exceptions like German split verbs). Deacon suggests this universal reflects selection that memory and sensory analysis exert on languages, rather than the reverse.
 *For learners:* Grouping adjacent words into chunks is a universal processing strategy, so learners can rely on adjacency when parsing phrases in a new language.
-Related: Co-evolution of Language and Brain, Subject-Predicate Distinction, Closed-Class Phrase Marker Words
+Related: Co-evolution of Language and Brain, Subject-Predicate Distinction, Short-Term Memory
 
 ### Language Is Not a More Complex Animal Call (p. 33)
 Deacon argues nonhuman communication is something quite different from language, not a simpler language; calling animal systems 'simple languages' is as misleading as calling them languages, and ignores their own non-linguistic sophistication. Language is an evolutionary anomaly, not an extreme.
@@ -84,7 +84,7 @@ Related: Children's Language Learning, Sherman and Austin, Yanomamo Peace Feast
 ### Speech Processing Adaptations (p. 336)
 Global perceptual, motor, and mnemonic regularities of speech, unlike grammatical logic, meet the criteria for genetic assimilation. Producing and analyzing over ten phonemes per second demands offloading lower-level analysis and articulation to fast automatic systems, possibly including some assimilated phoneme-distinction mechanisms.
 *For learners:* Fluent listening and speaking depend on automatized low-level sound processing, so learners need extensive exposure and practice to make phoneme perception and articulation automatic.
-Related: Vervet Monkey Alarm Calls, Language Instinct, Genetic Assimilation
+Related: Vervet Monkey Alarm Calls, Genetic Assimilation, Language Instinct
 
 ### Symbolic Associations Cannot Be Genetically Assimilated (p. 331)
 The same discontinuity between stimulus associations and symbolic reference that makes symbols hard to learn also makes them impossible to assimilate genetically. Words correlate minimally with referents and grammar even less with the world, so each person must learn symbolic correspondences from scratch.

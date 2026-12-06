@@ -2,15 +2,15 @@
 
 Why children learn languages so well, and what that means for any learner. Page numbers refer to the printed book.
 
-### Children's Language Learning (p. 26)
+### Children's Language Learning (p. 122)
 Children acquire language with paradoxical ease despite poor explicit learning abilities, passing through similar stages and learning second languages more completely than adults. Deacon explains this via immaturity-based learning biases and language adaptation to children.
 *For learners:* Children start with global symbolic meaning and unanalyzed phrases, then later dissect internal structure; adults can emulate this top-down sequence.
 Related: Symbol Learning, Baldwinian Evolution, Hierarchy of Reference
 
-### Less Is More Hypothesis (p. 111)
+### Less Is More Hypothesis (p. 128)
 Elissa Newport's proposal that children's learning limitations, such as weak memory consolidation and brief working memory, are actually advantageous for acquiring language. Deacon adopts it as the key to the paradox of child language learning.
 *For learners:* Processing small chunks and global patterns first, rather than trying to retain every detail, may be the efficient route into a language's structure.
-Related: Children's Language Learning, Co-evolution of Language and Brain, Immaturity as a Language-Learning Advantage
+Related: Children's Language Learning, Co-evolution of Language and Brain, Absolute Brain Size as Limiting Factor in Language Evolution
 
 ### Critical Period (p. 122)
 The idea that language must be acquired during a limited developmental window, after which acquisition becomes difficult or incomplete. Deacon accepts the phenomenon but reinterprets it: it is not a switched-off language module but the waning of a nonspecific learning bias of immature brains, possibly a mere 'spandrel' of maturation.
@@ -30,7 +30,7 @@ Related: Children's Language Learning, Less Is More Hypothesis, Critical Period
 ### Children's 'Lucky Guesses' About Grammar (p. 107)
 Children appear to anticipate how words work together with uncanny accuracy. Deacon agrees grammar is acquired by trial and error, but with a very high proportion of correct trials because children's strongly biased guesses match language regularities that evolved to fit those biases.
 *For learners:* Learners do not sample all possible structures; their biased guesses work because languages have evolved to reward them.
-Related: Languages Adapt to Children, Children's Minds as the Transmission Bottleneck, Languages Have Done Most of the Adapting
+Related: Languages Adapt to Children, Languages Have Done Most of the Adapting, Children's Minds as the Transmission Bottleneck
 
 ### Languages Adapted to Children's Learning Biases (p. 137)
 Following Newport, languages easier to acquire early replicate faster and more faithfully across generations, so social selection pushed all surviving languages to be learnable at the earliest possible age. Thus languages may be harder later only because they evolved to suit immature brains.
@@ -45,12 +45,12 @@ Related: Less Is More Hypothesis, Languages Adapt to Children, Children's 'Lucky
 ### Creole Languages / Creolization (p. 138)
 New languages that emerge from pidgins within one or two generations when children learn a pidgin as their only language. Creoles worldwide share features (minimal inflection, particles for tense, repetition for modifiers, restricted word order). Deacon explains this by children's generic learning constraints reshaping impoverished input, not an innate template.
 *For learners:* Children reinterpret partial input as a complete system, showing that learners actively regularize and fill gaps.
-Related: Top-Down Global-to-Specific Acquisition, Innate Grammatical Template (Bickerton), Sabir
+Related: Top-Down Global-to-Specific Acquisition, Innate Grammatical Template (Bickerton), Pidgin Languages
 
 ### Fail-Safe Symbol Learning (p. 412)
 Deacon's claim that human language acquisition evolved to be fail-safe: it succeeds across an enormous range of conditions, including brain damage and retardation. After roughly 2 million years of selection it has reached this status.
 *For learners:* Nearly every person has the neural equipment to learn a language; difficulty is not evidence of lacking the basic capacity.
-Related: Baldwinian Evolution, Overbuilt Brain for Symbol Learning, Genetic Fixation of Symbol-Learning Ability
+Related: Baldwinian Evolution, Overbuilt Brain for Symbol Learning, Near-Universal Human Symbol Acquisition
 
 ### Languages Have Done Most of the Adapting (p. 122)
 Brains and languages co-evolved, but because language changes hundreds or thousands of times faster, languages have done most of the adapting. Children seem preadapted to guess syntax because languages embody the most frequently guessed patterns.

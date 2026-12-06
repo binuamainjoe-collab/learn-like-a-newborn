@@ -2,7 +2,7 @@
 
 Where language lives in the brain (and where it does not). Page numbers refer to the printed book.
 
-### Prefrontal Expansion (p. 184)
+### Prefrontal Expansion (p. 257)
 The disproportionate enlargement of human prefrontal cortex and the shift in connectivity favoring its projections into other systems, interpreted as an exaggerated predisposition toward the learning strategy needed to cross from indexical to symbolic associations.
 *For learners:* Deacon ties this expansion to the human capacity to overcome the symbol-learning problem, suggesting language learning leans on prefrontal-style processing.
 Related: Brain Size, Prefrontal Cortex, Symbolic Threshold
@@ -10,7 +10,7 @@ Related: Brain Size, Prefrontal Cortex, Symbolic Threshold
 ### Using Information Negatively (Implicit 'Not') (p. 263)
 Deacon's unifying interpretation of prefrontal tasks: each involves a negation relation, using what was just done or seen against itself to inhibit an established correlation and shift to alternatives, so an implicit 'not' must be generated.
 *For learners:* Learning symbols requires suppressing obvious one-to-one correlations in favor of alternative, rule-based associations.
-Related: Learning-Set Transfer, Delayed Response / Delayed Alternation Task, Weak Prefrontal Regulation as Roadblock to Nonhuman Symbol Learning
+Related: Learning-Set Transfer, Delayed Response / Delayed Alternation Task, Perseveration
 
 ### Axonal Competition and Selective Elimination (p. 202)
 Axons from different neurons compete for the same synaptic targets; connections that fit functionally are retained and the rest are retracted. This Darwinian-like culling fine-tunes connectivity and produces precise, adaptive circuits with minimal prespecification.
@@ -25,7 +25,7 @@ Related: Brain Size, Language Evolution, Less Is More Hypothesis
 ### Function Words as Indexical Switches (p. 299)
 Deacon proposes that a small closed set of symbols was stripped of most semantic content so they function as indices, automatic switches that tag and route sentence chunks to the right brain regions. Being nearly free of semantic links, they can be learned by rote, retrieved with minimal mnemonic search, and represented locally, even subcortically.
 *For learners:* Grammatical function words can be acquired as rote, automatized cues rather than through deep semantic analysis, so drilling them to automaticity frees attention for meaning.
-Related: Symbolic Reference, Indexical Reference, Adaptive Modularity from Distributed Processing
+Related: Symbolic Reference, Indexical Reference, Mnemonic Overload
 
 ### Darwinian Processes in Brain Development (p. 195)
 Deacon's central developmental principle: the brain builds itself by overproducing cells and connections and then selectively retaining some and eliminating most, an internal analogue of natural selection. Evolution 'uses evolution itself as a design tool'.
@@ -50,7 +50,7 @@ Related: Brain Size, Symbol Learning, Encephalization
 ### Developmental Localization by Competitive Exclusion (p. 308)
 Language functions come to 'reside' in regions already suited to similar signal manipulations; with use and maturation that region specializes while others' contributions decline. Localization reflects surface computational demands of the specific language, not underlying symbolic logic.
 *For learners:* The brain areas your language uses are shaped by practice with that language's specific surface devices, which is why early sustained use matters.
-Related: Children's Language Learning, Lateralization as Consequence, Not Cause, Developmental Competition for Function
+Related: Children's Language Learning, Lateralization as Consequence, Not Cause, Grammar Module as Will-o'-the-Wisp
 
 ### Size Difference as Cognitive Bias (p. 223)
 Deacon's reinterpretation that relatively enlarged brain structures are not more powerful computers but shift the balance of computational influence, gaining more votes over outcomes in other structures.
@@ -85,7 +85,7 @@ Related: No Central Grammar Processor, English, Italian
 ### Early Prefrontal Damage Impairs Language Learning (p. 267)
 Deacon predicts prefrontal impairment early in life is far more devastating than later because it blocks the shift away from rote, stimulus-bound learning of words and phrases; such a child would need much more external support, like other species.
 *For learners:* Moving beyond rote phrase learning toward systematic relations is the critical step in early language acquisition.
-Related: Bates, Thal et al. 1994 study, Rote Learning
+Related: Rote Learning, Bates, Thal et al. 1994 study
 
 ### Early Wiring and Learning as One Spectrum (p. 474)
 Deacon's claim that developmental synapse selection and adult learning are two ends of the same Darwinian process of information generation in the brain.

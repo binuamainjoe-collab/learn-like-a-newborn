@@ -25,6 +25,19 @@ CORE = [
     "sherman_and_austin", "kanzi", "ritual", "prefrontal_expansion", "language_coevolution",
 ]
 
+# The graph keeps the page of whichever chunk described a concept first, which is
+# often an early preview. These are the pages of each core idea's main discussion
+# (printed book pages), checked against the section text and term frequency.
+PAGE_OVERRIDES = {
+    "symbolic_reference": "p. 79", "indexical_reference": "p. 73", "iconic_reference": "p. 73",
+    "hierarchy_of_reference": "p. 69", "symbolic_threshold": "p. 79", "sherman_and_austin": "p. 84",
+    "kanzi": "p. 125", "less_is_more_hypothesis": "p. 128", "languages_adapt_to_children": "p. 109",
+    "critical_period": "p. 122", "baldwinian_evolution": "p. 322", "language_as_parasite": "p. 111",
+    "combinatorial_rules": "p. 99", "ritual": "p. 401", "universal_grammar": "p. 102",
+    "prefrontal_expansion": "p. 257", "children_language_learning": "p. 122",
+    "mnemonic_overload": "p. 89", "symbol_learning": "p. 92",
+}
+
 TOPICS = {
     "symbols-and-reference": ("Symbols and reference",
         "Icon, index, symbol; how words get meaning; the symbolic threshold.",
@@ -107,7 +120,8 @@ def main():
             n = nodes[nid]
             rel = sorted((x for x in neigh[nid] if x in nodes and nodes[x].get("file_type") != "document"),
                          key=lambda x: -degree[x])[:3]
-            parts = [f"### {n['label']} ({n.get('source_location') or 'p. ?'})",
+            page = PAGE_OVERRIDES.get(nid) or n.get("source_location") or "p. ?"
+            parts = [f"### {n['label']} ({page})",
                      (n.get("description") or "").strip()]
             if n.get("learning_relevance"):
                 parts.append(f"*For learners:* {n['learning_relevance'].strip()}")

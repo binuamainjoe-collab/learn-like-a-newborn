@@ -2,12 +2,12 @@
 
 How grammar emerges from symbol use, and Deacon's critique of innate grammar. Page numbers refer to the printed book.
 
-### Universal Grammar (p. 27)
+### Universal Grammar (p. 102)
 Chomsky's proposal that all grammars are variants of one generic grammar built into the brain prior to experience, like firmware in a computer, and imposed on strings of words. Deacon argues it is a placeholder for what could not be explained as learned, not a causal explanation.
 *For learners:* Learners should not expect grammar to be pre-installed; grammatical regularities are learned, aided by general biases and by languages being shaped to be learnable.
 Related: Symbolic Reference, Co-evolution of Language and Brain, Baldwinian Evolution
 
-### Combinatorial Rules (Syntax) (p. 32)
+### Combinatorial Rules (Syntax) (p. 99)
 The regularities of allowed and forbidden combinations and substitutions among symbols. Deacon says symbolic reference derives from combinatorial possibilities and impossibilities, so combinations are needed both to discover reference in learning and to use it in communication; they encode ways objects can be related, not objects.
 *For learners:* Meaning is discovered through which words can and cannot go together, so exposure to varied combinations (and to what is ungrammatical) is essential.
 Related: Symbolic Reference, Humpback Whale Song, Features of a Languagelike Signal
